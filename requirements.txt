@@ -1,0 +1,17 @@
+# ── Document parsing ──────────────────────────────────────────────────────────
+PyMuPDF>=1.23.0          # PDF text extraction (import as fitz)
+
+# ── Embeddings (offline, downloads once ~90 MB) ───────────────────────────────
+sentence-transformers>=2.6.0
+
+# ── Vector store (fully local, no server needed) ─────────────────────────────
+chromadb>=0.5.0
+
+# ── CLI interface ─────────────────────────────────────────────────────────────
+rich>=13.7.0
+
+# ── HTTP (for Ollama API calls) ───────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Optional: GPT4All fallback if Ollama is not installed ────────────────────
+# gpt4all>=2.7.0
